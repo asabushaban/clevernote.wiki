@@ -1,1 +1,1 @@
-![](file:///Users/Amjidy/Desktop/Clevernote%20Schema.png)
+[[https://github.com/asabushaban/authenticate-me/blob/main/Clevernote%20Schema%202.png]]
