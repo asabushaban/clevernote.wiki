@@ -38,4 +38,5 @@
 | created_at  | datetime  | not null                         |
 
 *`user_Id` references `user` table
+
 *`notebook_Id` references `notebook` table
