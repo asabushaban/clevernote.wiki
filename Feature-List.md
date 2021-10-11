@@ -4,7 +4,7 @@ Welcome to Clevernote - a clone of Evernote!
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Logged in users are directed to the home page which displays events.
+* Logged in users are directed to the home page which displays their notes.
 * Logged out users are directed to a splash page.
 * Development of splash page.
 
